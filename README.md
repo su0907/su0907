@@ -23,6 +23,7 @@
 | [**포트폴리오 사이트**](https://github.com/su0907/portfolio-website) (개인) | 프로젝트 소개 웹사이트 | React, Vercel |
 
 ### 📜 Certificate
+- 정보처리기사 (2026.12)
 - 정보처리산업기사 (2025.06)
 
 ### 🔗 Links
